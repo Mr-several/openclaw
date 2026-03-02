@@ -906,6 +906,7 @@
                   "channels/slack",
                   "channels/feishu",
                   "channels/googlechat",
+                  "channels/homeassistant",
                   "channels/mattermost",
                   "channels/signal",
                   "channels/imessage",

@@ -1,0 +1,12 @@
+{
+  "id": "homeassistant",
+  "name": "Home Assistant",
+  "description": "Home Assistant channel plugin with delegated outbound routing.",
+  "channels": ["homeassistant"],
+  "skills": ["./skills"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

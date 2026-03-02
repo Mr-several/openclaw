@@ -25,6 +25,11 @@
       - any-glob-to-any-file:
           - "extensions/googlechat/**"
           - "docs/channels/googlechat.md"
+"channel: homeassistant":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "extensions/homeassistant/**"
+          - "docs/channels/homeassistant.md"
 "channel: imessage":
   - changed-files:
       - any-glob-to-any-file:

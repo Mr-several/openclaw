@@ -1,0 +1,30 @@
+{
+  "name": "@openclaw/homeassistant",
+  "version": "2026.3.1",
+  "description": "OpenClaw Home Assistant channel plugin",
+  "type": "module",
+  "dependencies": {
+    "ws": "^8.19.0",
+    "zod": "^4.3.6"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "homeassistant",
+      "label": "Home Assistant",
+      "selectionLabel": "Home Assistant (WebSocket)",
+      "docsPath": "/channels/homeassistant",
+      "docsLabel": "homeassistant",
+      "blurb": "Inbound Home Assistant events with delegated outbound replies.",
+      "order": 85,
+      "quickstartAllowFrom": false
+    },
+    "install": {
+      "npmSpec": "@openclaw/homeassistant",
+      "localPath": "extensions/homeassistant",
+      "defaultChoice": "npm"
+    }
+  }
+}
